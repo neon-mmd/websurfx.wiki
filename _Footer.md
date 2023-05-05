@@ -1,0 +1,1 @@
+This is _Websurfx_ wiki. [Go back to Home](https://github.com/neon-mmd/websurfx/wiki).
