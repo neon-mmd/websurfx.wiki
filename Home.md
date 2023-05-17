@@ -7,6 +7,6 @@
 - [Theming](https://github.com/neon-mmd/websurfx/wiki/theming)
 
 # Developers
-- [**Contribute**](https://github.com/neon-mmd/websurfx/blob/master/CONTRIBUTING.org)
+- [**Contribute**](https://github.com/neon-mmd/websurfx/blob/master/CONTRIBUTING.md)
 - [**Coding style**](https://rust-lang.github.io/api-guidelines/naming.html)
 
