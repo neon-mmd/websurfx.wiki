@@ -6,7 +6,7 @@ To get started with Websurfx, clone the repository, edit the config file which i
 git clone https://github.com/neon-mmd/websurfx.git
 cd websurfx
 cargo build
-redis-server -p 8082 &
+redis-server --port 8082 &
 ./target/debug/websurfx
 ```
 
@@ -19,7 +19,7 @@ git clone https://github.com/neon-mmd/websurfx.git
 cd websurfx
 git checkout rolling
 cargo build
-redis-server -p 8082 &
+redis-server --port 8082 &
 ./target/debug/websurfx
 ```
 
