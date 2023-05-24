@@ -1,3 +1,4 @@
+# General
 - [Introduction](https://github.com/neon-mmd/websurfx/wiki/introduction)
 - [**FAQ**](https://github.com/neon-mmd/websurfx/wiki/faq)
 
